@@ -82,4 +82,9 @@ Successfully rebased and updated refs/heads/main.
 git push -> Everything up-to-date
 
 \- Git a sauté X' (même changement que X, déjà sur GitHub) : la correction du message est perdue. Il fallait faire l'amend à l'étape 10, AVANT le push de X.
+## Étape 18
+
+\- Commit : https://github.com/Cedricboa/demo-git-adou/commit/2d37f00
+
+\- Issue : https://github.com/Cedricboa/demo-git-adou/issues/1
 
